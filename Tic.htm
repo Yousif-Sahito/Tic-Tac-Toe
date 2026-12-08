@@ -8,26 +8,25 @@
 </head>
 <body>
     <div class="msg-container hide">
-        <p id="msg">Winner</p> <!-- ✅ Correct -->
-
-         <button id="new-btn">New Game</button>
+        <p id="msg" role="status" aria-live="polite" aria-atomic="true">Winner</p>
+        <button id="new-btn" type="button">New Game</button>
     </div>
     <main>
-        <h1>Tic Toc Toe</h1>
+        <h1>Tic Tac Toe</h1>
         <div class="container">
-            <div class="game">
-                <button  class="box"></button>
-                <button  class="box"></button>
-                <button  class="box"></button>
-                <button  class="box"></button>
-                <button  class="box"></button>
-                <button  class="box"></button>
-                <button  class="box"></button>
-                <button  class="box"></button>
-                <button  class="box"></button>
+            <div class="game" role="group" aria-label="Tic Tac Toe board">
+                <button class="box" type="button" aria-label="Row 1, column 1"></button>
+                <button class="box" type="button" aria-label="Row 1, column 2"></button>
+                <button class="box" type="button" aria-label="Row 1, column 3"></button>
+                <button class="box" type="button" aria-label="Row 2, column 1"></button>
+                <button class="box" type="button" aria-label="Row 2, column 2"></button>
+                <button class="box" type="button" aria-label="Row 2, column 3"></button>
+                <button class="box" type="button" aria-label="Row 3, column 1"></button>
+                <button class="box" type="button" aria-label="Row 3, column 2"></button>
+                <button class="box" type="button" aria-label="Row 3, column 3"></button>
             </div>
         </div>
-        <button id="Reset-btn">Reset Game</button>
+        <button id="Reset-btn" type="button">Reset Game</button>
     </main>
     <script src="Tic.js"></script>
 </body>
